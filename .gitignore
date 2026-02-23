@@ -1,0 +1,8 @@
+target/
+.idea/
+bin/
+*.class
+.metadata/
+.settings/
+.classpath
+.project
